@@ -1,6 +1,6 @@
 moveit_setup_assistant_config:
   urdf:
-    package: ur_yt_sim
+    package: ur5_simulation
     relative_path: urdf/ur5_camera_gripper.urdf.xacro
   srdf:
     relative_path: config/ur.srdf
